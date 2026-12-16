@@ -243,12 +243,12 @@ export function buildSvg(grid) {
   <style>
     :root {
       --empty:#ebedf0; --l1:#9be9a8; --l2:#40c463; --l3:#30a14e; --l4:#216e39;
-      --pac:#ffd93b; --pellet:#e0a92e;
+      --pac:#ff3030;; --pellet:#e0a92e;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --empty:#161b22; --l1:#0e4429; --l2:#006d32; --l3:#26a641; --l4:#39d353;
-        --pac:#ffd93b; --pellet:#ffe08a;
+        --pac:#ff3030;; --pellet:#ffe08a;
       }
     }
     .empty { fill: var(--empty); }
